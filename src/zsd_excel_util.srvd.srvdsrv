@@ -1,0 +1,4 @@
+@EndUserText.label: '_EXCEL_UTIL'
+define service ZSD_EXCEL_UTIL {
+  expose ZCE_EXCEL_UTIL;
+}
